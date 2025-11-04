@@ -1,24 +1,49 @@
-# Project Title: Wildyn North
+# 🦌 Wildlife Sighting and Reporting System
 
-## 📌 Version
-version 1.0
+A Final Year Project (FYP) designed to enable **individuals and communities** to easily **report and track wildlife sightings**, contributing to wildlife monitoring and conservation efforts.  
+The system allows users to sign in, submit wildlife reports with details (species, location, time, photos), and view other reported sightings through an interactive platform.
 
-## 👥 Group Members
-- Member 1: Aleeha Akhlaq
-- Member 2: Azka Humayon
-- Member 3: Rida Fatima
+---
 
-## 📖 About the System
-This project is a **Wildlife Sighting & Reporting App** that allows users to record and report wildlife encounters.  
-The app enables users to easily log species details, locations, and observations to support wildlife awareness and conservation.
+## 📌 Features
 
+- 🌿 **User Roles**  
+  - **Community Users** – submit and view group wildlife reports  
+  - **Individual Users** – create personal accounts and report sightings independently
 
-The system is designed to be:
-- ✅ Easy to set up and run
-- ✅ Modular and extendable
-- ✅ A starting point for implementing new features and functionality
+- 📍 **Wildlife Sighting Reports**  
+  - Record species details, date, time, and location  
+  - Upload images as evidence  
+  - Reports are stored as *verified* or *unverified* in the system
 
-## ⚙️ Project Setup
-1. Clone the repository  
-   ```bash
-   git clone 
+- 🌐 **Interactive UI**  
+  - Simple and clean sign-in interface for different user types  
+  - Navigation bar for exploring reports and submitting sightings
+
+- 🧠 **Data Management**  
+  - All reports are saved to a connected database for future analysis and retrieval
+
+---
+
+## 🛠️ Tech Stack
+
+| Component          | Technology Used              |
+|--------------------|-------------------------------|
+| Frontend           | React Native (Expo)          |
+| Backend            | Node.js / Express.js         |
+| Database           | Firebase  |
+| Version Control    | Git & GitHub                 |
+
+---
+
+## 📲 Getting Started
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/AzkaH14/Wildyn-North.git
+cd REPOSITORY_NAME
+
+## 🛠️ Project team members
+Member 1: Azka Humayon 47631
+Member 2: Aleeha Akhlaq 46174
+Member 3: Rida Fatima 48403
